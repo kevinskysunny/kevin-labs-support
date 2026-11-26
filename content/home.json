@@ -18,7 +18,7 @@
         "name": "MacPulse",
         "purpose": "Mac performance diagnostics",
         "description": "Find resource-heavy apps and review slowdowns on a 24-hour timeline.",
-        "href": "https://macpulse.kevinlabs.app/en/",
+        "href": "https://macpulse.kevinlabs.app/",
         "action": "Explore app",
         "icon": "assets/macpulse-icon.png",
         "featured": true
