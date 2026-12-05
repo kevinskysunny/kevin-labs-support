@@ -82,16 +82,6 @@
         "action": "Explore app",
         "icon": "assets/netdoctor-icon.png",
         "featured": false
-      },
-      {
-        "id": "ksic-studio",
-        "name": "KSIC Studio",
-        "purpose": "Work links & workspace hub",
-        "description": "Organize, search, and launch all your work links and project files in one place.",
-        "href": "ksic-studio/index.html",
-        "action": "Explore app",
-        "icon": "assets/ksic-studio-icon.png",
-        "featured": false
       }
     ]
   },
@@ -177,16 +167,6 @@
         "href": "netdoctor/index.html",
         "action": "了解应用",
         "icon": "assets/netdoctor-icon.png",
-        "featured": false
-      },
-      {
-        "id": "ksic-studio",
-        "name": "KSIC Studio",
-        "purpose": "工作入口与资源中枢",
-        "description": "集中管理项目网站、文档与日常工具，用快捷键快速搜索与打开。",
-        "href": "ksic-studio/index.html",
-        "action": "了解应用",
-        "icon": "assets/ksic-studio-icon.png",
         "featured": false
       }
     ]
@@ -274,16 +254,6 @@
         "action": "アプリを見る",
         "icon": "assets/netdoctor-icon.png",
         "featured": false
-      },
-      {
-        "id": "ksic-studio",
-        "name": "KSIC Studio",
-        "purpose": "作業リンクとリソース集約",
-        "description": "仕事のサイト・資料・ツールを一元管理し、ショートカットで瞬時に検索・起動。",
-        "href": "ksic-studio/index.html",
-        "action": "アプリを見る",
-        "icon": "assets/ksic-studio-icon.png",
-        "featured": false
       }
     ]
   },
@@ -369,16 +339,6 @@
         "href": "netdoctor/index.html",
         "action": "앱 알아보기",
         "icon": "assets/netdoctor-icon.png",
-        "featured": false
-      },
-      {
-        "id": "ksic-studio",
-        "name": "KSIC Studio",
-        "purpose": "업무 링크 및 작업 공간 허브",
-        "description": "업무 사이트와 자료를 한곳에 정리하고 단축키로 빠르게 검색해 실행하세요.",
-        "href": "ksic-studio/index.html",
-        "action": "앱 알아보기",
-        "icon": "assets/ksic-studio-icon.png",
         "featured": false
       }
     ]
@@ -466,16 +426,6 @@
         "action": "App entdecken",
         "icon": "assets/netdoctor-icon.png",
         "featured": false
-      },
-      {
-        "id": "ksic-studio",
-        "name": "KSIC Studio",
-        "purpose": "Arbeitslinks & Ressourcen-Hub",
-        "description": "Projekt-Websites und Arbeitsmittel zentral bündeln, schnell suchen und öffnen.",
-        "href": "ksic-studio/index.html",
-        "action": "App entdecken",
-        "icon": "assets/ksic-studio-icon.png",
-        "featured": false
       }
     ]
   },
@@ -561,16 +511,6 @@
         "href": "netdoctor/index.html",
         "action": "Découvrir l’app",
         "icon": "assets/netdoctor-icon.png",
-        "featured": false
-      },
-      {
-        "id": "ksic-studio",
-        "name": "KSIC Studio",
-        "purpose": "Hub de liens & ressources pro",
-        "description": "Centralisez sites de projets et outils de travail, puis recherchez et ouvrez en un éclair.",
-        "href": "ksic-studio/index.html",
-        "action": "Découvrir l’app",
-        "icon": "assets/ksic-studio-icon.png",
         "featured": false
       }
     ]
@@ -658,16 +598,6 @@
         "action": "Conocer la app",
         "icon": "assets/netdoctor-icon.png",
         "featured": false
-      },
-      {
-        "id": "ksic-studio",
-        "name": "KSIC Studio",
-        "purpose": "Centro de recursos y enlaces",
-        "description": "Organiza webs y recursos de trabajo en un solo lugar con búsqueda y apertura rápida.",
-        "href": "ksic-studio/index.html",
-        "action": "Conocer la app",
-        "icon": "assets/ksic-studio-icon.png",
-        "featured": false
       }
     ]
   },
@@ -753,16 +683,6 @@
         "href": "netdoctor/index.html",
         "action": "Conhecer o app",
         "icon": "assets/netdoctor-icon.png",
-        "featured": false
-      },
-      {
-        "id": "ksic-studio",
-        "name": "KSIC Studio",
-        "purpose": "Central de links e trabalho",
-        "description": "Centralize sites e recursos de trabalho para pesquisar e abrir instantaneamente.",
-        "href": "ksic-studio/index.html",
-        "action": "Conhecer o app",
-        "icon": "assets/ksic-studio-icon.png",
         "featured": false
       }
     ]

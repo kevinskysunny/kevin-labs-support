@@ -42,7 +42,7 @@ test('language fallback and header DOM stay usable before scripts run',()=>{
   assert.match(html,/noscript data-language-fallback/);
  }
 });
-test('homepage preserves the confirmed flagship order and six utility products without promoting the store edition',()=>{
+test('homepage preserves the confirmed flagship order and five utility products without promoting removed store editions',()=>{
  const html=read('index.html');
  const sections=[...html.matchAll(/<section data-lang="([a-z]{2})"[^>]*>([\s\S]*?)(?=<section class="faq-section">)/g)];
  assert.equal(sections.length,8);
@@ -50,9 +50,9 @@ test('homepage preserves the confirmed flagship order and six utility products w
   const featured=[...section.matchAll(/class="product-card" data-product="([^"]+)"/g)].map(x=>x[1]);
   const others=[...section.matchAll(/class="tool-card" data-product="([^"]+)"/g)].map(x=>x[1]);
   assert.deepEqual(featured,['volmix','macpulse','barnest-pro'],lang);
-  assert.deepEqual(others,['nextmirror','smoothcast','presenter-deck','mindcharge','netdoctor','ksic-studio'],lang);
-  assert.equal(new Set([...featured,...others]).size,9);
-  assert.doesNotMatch(section,/href="barnest\/|src="assets\/barnest-icon.png"|legacy-support/);
+  assert.deepEqual(others,['nextmirror','smoothcast','presenter-deck','mindcharge','netdoctor'],lang);
+  assert.equal(new Set([...featured,...others]).size,8);
+  assert.doesNotMatch(section,/href="barnest\/|src="assets\/barnest-icon\.png"|legacy-support|href="ksic-studio\/|src="assets\/ksic-studio-icon\.png"|data-product="ksic-studio"/);
  }
 });
 test('NextMirror catalog points to its licensed product domain and manual launch offer',()=>{

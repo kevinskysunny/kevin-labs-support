@@ -15,12 +15,12 @@ try {
    for(const field of ['og:title','twitter:title'])assert.equal(metadata.fields[field],ui[locale].homeMetaTitle);
    for(const field of ['description','og:description','twitter:description'])assert.equal(metadata.fields[field],ui[locale].homeMetaDescription);
 
-   assert.equal(await page.locator('section:not([hidden]) .other-products .tool-card').count(),6);
+   assert.equal(await page.locator('section:not([hidden]) .other-products .tool-card').count(),5);
    const urls=await page.locator('main a').evaluateAll(nodes=>nodes.filter(n=>n.getClientRects().length).map(n=>n.href));
    assert.ok(urls.every(url=>!new URL(url).searchParams.has('lang')));
    const order=await page.locator('section:not([hidden]) .product-card').evaluateAll(nodes=>nodes.map(n=>n.dataset.product));
    assert.deepEqual(order,['volmix','macpulse','barnest-pro']);
-   assert.deepEqual(await page.locator('section:not([hidden]) .other-products .tool-card').evaluateAll(nodes=>nodes.map(n=>n.dataset.product)),['nextmirror','smoothcast','presenter-deck','mindcharge','netdoctor','ksic-studio']);
+   assert.deepEqual(await page.locator('section:not([hidden]) .other-products .tool-card').evaluateAll(nodes=>nodes.map(n=>n.dataset.product)),['nextmirror','smoothcast','presenter-deck','mindcharge','netdoctor']);
   }
   await fs.mkdir('output/playwright',{recursive:true});await page.screenshot({path:`output/playwright/seo-home-${width}.png`,fullPage:true});
  }
@@ -31,5 +31,5 @@ try {
   console.log('LIVE MindCharge loaded button:',await p.locator('.download').evaluate(n=>({text:n.textContent,href:n.href,disabled:n.getAttribute('aria-disabled')})));
   await live.close();
  }
- console.log('PASS: three featured/six secondary products, order and clean URLs in eight languages plus system mode, at mobile/desktop widths.');
+ console.log('PASS: three featured/five secondary products, order and clean URLs in eight languages plus system mode, at mobile/desktop widths.');
 } finally {await close();}
